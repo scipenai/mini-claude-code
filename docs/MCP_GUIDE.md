@@ -105,6 +105,20 @@ Communicates with remote MCP servers via Streamable HTTP, the latest HTTP transp
 }
 ```
 
+For quick zero-auth testing with a live public endpoint ([Health Vietnam](https://github.com/healthvietnam/healthvietnam.com), 12 read-only medical reference and WHO Asia-Pacific calculator tools; non-diagnostic, avoid sending identifiable PHI):
+
+```json
+{
+  "mcpServers": [
+    {
+      "name": "healthvietnam",
+      "transport": "streamable_http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  ]
+}
+```
+
 #### 3. SSE Transport (Deprecated, backward compatibility only)
 
 **Protocol Version: 2024-11-05 (Old Standard)**
