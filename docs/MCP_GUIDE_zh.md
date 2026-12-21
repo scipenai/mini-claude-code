@@ -105,6 +105,20 @@ Mini Claude Code 支持三种 MCP 传输方式：
 }
 ```
 
+若需要直接测试免 API 密钥的公开只读服务，可接入 [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)（提供 12 个非诊断医学参考与 WHO 亚太计算工具；请勿发送可识别个人身份的健康信息）：
+
+```json
+{
+  "mcpServers": [
+    {
+      "name": "healthvietnam",
+      "transport": "streamable_http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  ]
+}
+```
+
 #### 3. SSE 传输（已弃用，仅用于向后兼容）
 
 **协议版本：2024-11-05（旧标准）**
